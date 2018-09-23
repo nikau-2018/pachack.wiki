@@ -5,58 +5,40 @@
 ### POST /auth/register
 
 ```
-REGISTER_PENDING
-REGISTER
-REGISTER_ERROR
+{
+  "username": "Foople",
+  "password": "Worfle"
+}
 ```
 
 ### POST /auth/login
 
 ```
-LOGIN_PENDING
-LOGIN
-LOGIN_ERROR
+{
+  "username": "Foople",
+  "password": "Worfle"
+}
 ```
 
 ### GET auth/logout
 
-```
-LOGOUT_PENDING
-LOGOUT
-LOGOUT_ERROR
-```
-
 ### GET lunchboxes
 ### GET lunchboxes/:id
-
-Should these return the lunchboxes for the current user? Should we use the same actions to get one lunchbox that we use to get a list of them?
-
-```
-GET_LUNCHBOXES_PENDING
-GET_LUNCHBOXES
-GET_LUNCHBOXES_ERROR
-```
 
 ### POST lunchboxes
 
 ```
-CREATE_LUNCHBOX_PENDING
-CREATE_LUNCHBOX
-CREATE_LUNCHBOX_ERROR
+{
+  "userId": 12345
+}
 ```
 
 ## PUT lunchboxes/:id
 
 ```
-UPDATE_LUNCHBOX_PENDING
-UPDATE_LUNCHBOX
-UPDATE_LUNCHBOX_ERROR
+{
+  protein: 54321
+}
 ```
 
 ## DELETE lunchboxes/:id
-
-```
-DELETE_LUNCHBOX_PENDING
-DELETE_LUNCHBOX
-DELETE_LUNCHBOX_ERROR
-```
