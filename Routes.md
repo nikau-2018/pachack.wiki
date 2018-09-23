@@ -41,4 +41,12 @@
 }
 ```
 
+or (to remove):
+
+```
+{
+  produce: null
+}
+```
+
 ## DELETE lunchboxes/:id
