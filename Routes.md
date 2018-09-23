@@ -22,6 +22,8 @@
 
 ### GET auth/logout
 
+### GET foods
+
 ### GET lunchboxes
 ### GET lunchboxes/:id
 
