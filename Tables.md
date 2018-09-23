@@ -11,12 +11,12 @@ hash
 
 ```
 id
-user_id
-protein
-produce
-grains
-dairy
-other
+user_id _(FK: users.id)_
+protein _(FK: foods.id)_
+produce _(FK: foods.id)_
+grains _(FK: foods.id)_
+dairy _(FK: foods.id)_
+other _(FK: foods.id)_
 created_at
 updated_at
 ```
@@ -26,7 +26,7 @@ updated_at
 ```
 id
 name
-category_id
+category_id _(FK: categories.id)_
 ```
 
 ## categories
