@@ -1,5 +1,6 @@
 ```js
 {
+
   currentUser: {
     user: {
       id: 12345,
@@ -9,6 +10,7 @@
     error: null,
     pending: false
   },
+
   currentBox: {
     lunchbox: {
       id: 54321,
@@ -21,8 +23,18 @@
     },
     error: null,
     pending: false
+  },
+
+  foods: {
+    produce: [
+      { id: 2222, name: 'cabbage', categoryId: 1 } 
+    ],
+    protein: [],
+    dairy: [],
+    grains: [],
+    other: []
   }
 }
 ```
 
-Errors can be strings or `null`. `user` and `lunchbox` can be `null.
+Errors can be strings or `null`. `user`, `lunchbox`, and food categories can be `null`.
