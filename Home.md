@@ -32,12 +32,4 @@ Amy Han [@amy-han](https://github.com/amy-han)
 Emily Parkes [@emilyparkes](https://github.com/emilyparkes)  
 
 
-## WireFrames
-
-![1](./20180919_230402.jpg)
-![2](./20180919_230507.jpg)
-![3](./20180919_230540.jpg)
-![4](./20180919_230622.jpg)
-![5](./20180919_230636.jpg)
-
 
