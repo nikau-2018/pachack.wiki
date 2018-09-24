@@ -1,14 +1,19 @@
-## CSS Framework 
+# CSS Framework 
 This app will be using [Bootstrap](https://getbootstrap.com/docs/4.1/getting-started/introduction/).  
 The [documentation](https://getbootstrap.com/docs/4.1/components/alerts/) shows examples for certain elements in a component, or you can see examples of [whole page layouts](https://getbootstrap.com/docs/4.1/examples/).  
+ 
+## Guides
+* All pages should have centered content.
+* All buttons should be the same colour and style.
   
-## Icon 
+
+### Icon 
 ![icon](https://github.com/nikau-2018/lunchbunch/blob/development/client/public/lb-favicon.ico)
 
-## Logo  
+### Logo  
 ![logo](https://github.com/nikau-2018/lunchbunch/blob/development/client/src/components/Header/images/lb_logo.png)
 
-## Colours  
+### Colours  
 > These are colours found within the logo itself and will look different across different browsers.  
 
 **Light Blue (background)**
@@ -27,7 +32,7 @@ The [documentation](https://getbootstrap.com/docs/4.1/components/alerts/) shows 
 * #C3B8C6
 * rgb(195, 184 198)
 
-## Fonts
+### Fonts
 
 * Logo Font: TBC
 * Body Font: TBC
