@@ -4,7 +4,8 @@ The [documentation](https://getbootstrap.com/docs/4.1/components/alerts/) shows 
  
 ## Guides
 * All pages should have centered content.
-* All buttons should be the same colour and style.
+* All buttons should be Light Blue.
+* All components should be responsive to tablet and mobile landscape size.
   
 
 ### Icon 
