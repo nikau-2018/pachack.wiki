@@ -35,5 +35,5 @@ The [documentation](https://getbootstrap.com/docs/4.1/components/alerts/) shows 
 
 ### Fonts
 
-* Logo Font: TBC
-* Body Font: TBC
+* Logo and Title Font: Google Fonts, [Covered by Your Grace](https://fonts.google.com/specimen/Covered+By+Your+Grace?selection.family=Covered+By+Your+Grace)
+* Body Font: Open Sans
