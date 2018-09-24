@@ -1,6 +1,10 @@
 ## CSS Framework 
 This app will be using [Bootstrap](https://getbootstrap.com/docs/4.1/getting-started/introduction/).  
 The [documentation](https://getbootstrap.com/docs/4.1/components/alerts/) shows examples for certain elements in a component, or you can see examples of [whole page layouts](https://getbootstrap.com/docs/4.1/examples/).  
+  
+## Icon 
+![icon](https://github.com/nikau-2018/lunchbunch/blob/development/client/public/lb-favicon.ico)
+> This should replace line 12 in `public/index.html` - `/favicon.ico` with `/lb-favicon.ico`  
 
 ## Logo  
 ![logo](https://github.com/nikau-2018/lunchbunch/blob/development/client/src/components/Header/images/lb_logo.png)
