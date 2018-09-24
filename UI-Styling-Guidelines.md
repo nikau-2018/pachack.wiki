@@ -4,7 +4,6 @@ The [documentation](https://getbootstrap.com/docs/4.1/components/alerts/) shows 
   
 ## Icon 
 ![icon](https://github.com/nikau-2018/lunchbunch/blob/development/client/public/lb-favicon.ico)
-> This should replace line 12 in `public/index.html` - `/favicon.ico` with `/lb-favicon.ico`  
 
 ## Logo  
 ![logo](https://github.com/nikau-2018/lunchbunch/blob/development/client/src/components/Header/images/lb_logo.png)
