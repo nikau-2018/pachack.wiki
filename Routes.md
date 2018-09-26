@@ -2,34 +2,6 @@
 
 (all preceded by /api/v1)
 
-### POST /adduser
-
-```js
-{
-  "email": "person@gmail.com",
-  "password": "password"
-}
-```
-
-### PUT /updateUser
-
-```js
-{
-  "email": "person@gmail.com",
-  "password": "password"
-}
-```
-### PUT /updateUser
-
-```js
-{
-  "email": "person@gmail.com",
-  "password": "password"
-}
-```
-
-
-
 
 ### POST /auth/login
 
