@@ -10,14 +10,7 @@
   "password": "password"
 }
 ```
-### POST /addproduce
 
-```js
-{
-  "email": "person@gmail.com",
-  "password": "password"
-}
-```
 ### PUT /updateUser
 
 ```js
