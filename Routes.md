@@ -6,71 +6,77 @@
 
 ```js
 {
-  "name": "Person",
-  "email": "person@gmail.com"
-  "hash": "password"
+  "email": "person@gmail.com",
+  "password": "password"
 }
 ```
-
 ### POST /addproduce
 
 ```js
 {
-  "name": "Apple",
-  "price": "$4"
-  "image": "image.jpg"
-  "address": "5 Happy Lane"
-  "suburb": "Parnell"
-  "city": "Auckland"
-  "postcode": "0622"
-  "quantity": "12",
-  "description": "Picked last week, good for another week",
-  "category": "fruit",
-  "organic": "true",
-  "free-range": "false"
+  "email": "person@gmail.com",
+  "password": "password"
 }
 ```
-
-
 ### PUT /updateUser
 
 ```js
 {
-  "name": "Frank Food",
-  "email": "person@gmail.com"
+  "email": "person@gmail.com",
+  "password": "password"
 }
 ```
-
-### PUT /updateProduce
+### PUT /updateUser
 
 ```js
 {
-  "name": "Apple",
-  "price": "$4"
-  "image": "image.jpg"
-  "address": "5 Happy Lane"
-  "suburb": "Parnell"
-  "city": "Auckland"
-  "postcode": "0622"
-  "quantity": "12",
-  "description": "Picked last week, good for another week",
-  "category": "fruit",
-  "organic": "true",
-  "free-range": "false"
+  "email": "person@gmail.com",
+  "password": "password"
 }
 ```
 
-### DEL /deleteProduce
-
-### DEL /deleteUser
-
-### GET /getProduce
-
-### GET /getUser
-
-### GET /getSellers
 
 
 
+### POST /auth/login
 
+```js
+{
+  "username": "Foople",
+  "password": "Worfle"
+}
+```
+
+### GET auth/logout
+
+### GET foods
+
+### GET lunchboxes
+### GET lunchboxes/:id
+
+### POST lunchboxes
+
+```js
+{
+  "userId": 12345
+}
+```
+
+## PUT lunchboxes/:id
+
+```js
+{
+  protein: 54321
+}
+```
+
+or (to remove):
+
+```js
+{
+  produce: null
+}
+```
+
+## DELETE lunchboxes/:id
 
